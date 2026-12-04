@@ -1,0 +1,15 @@
+.page {
+  min-height: 100vh;
+  padding: clamp(2rem, 7vw, 5rem) 1.5rem;
+  background: #fbfaf7;
+  color: #24231f;
+  color-scheme: light;
+  font: 1.0625rem/1.55 Georgia, serif;
+}
+
+.page article { max-width: 61ch; margin-inline: auto; }
+.page h1 { margin: 0 0 1rem; font: bold 2.25rem/1.1 Georgia, serif; letter-spacing: -.035em; }
+.page h2 { margin-bottom: .65rem; font: bold 1.3rem/1.25 Georgia, serif; }
+.page section { margin-top: 2.25rem; }
+.page p + p, .page li + li { margin-top: .65rem; }
+.page small { display: block; color: #605d55; font-size: .875rem; }
