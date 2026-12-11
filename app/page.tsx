@@ -10,8 +10,9 @@ export default function Portfolio() {
         </header>
         <section>
           <h2>Selected work</h2>
-          <p><strong>Fraud detection at Uber.</strong> I built a pipeline that compares incoming support tickets with past fraud cases. It processes more than 100,000 tickets a day.</p>
-          <p><strong>Collaboration portal at Microsoft.</strong> For my capstone, I led the design and development of a collaboration portal. We shipped the first production version in five months.</p>
+          <p><strong>Fraud detection at Uber.</strong> I built a real-time pipeline that compares incoming support tickets with past fraud cases and flags likely matches for agents to review. It processes 100,000+ tickets a day.</p>
+          <p><strong>University Collaboration Portal at Microsoft.</strong> I designed the architecture and built the project-matching feature for a portal used by 25+ university partners. Presented at UC Irvine’s 2026 ICS Project Expo.</p>
+          <p><strong>AutoResearch at Uber.</strong> Co-built a machine learning research pipeline that proposes experiments, implements them, and checks the results. Runs on CPUs and cut experiment turnaround from 20 hours to under an hour.</p>
         </section>
         <section>
           <h2>Experience</h2>
